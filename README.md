@@ -1,13 +1,12 @@
-# GS Consulting · Giuseppe Scordamaglia
+# Giuseppe Scordamaglia Consulting
 
-Sito ufficiale di **Giuseppe Scordamaglia Consulting**: strategia, dati, digitalizzazione e formazione.
+Sito statico (HTML/CSS/JS) pubblicato con GitHub Pages su https://giuseppescordamagliaconsulting.it
 
-Sito statico (HTML/CSS/JS, nessuna build) pubblicato con GitHub Pages.
-
-- `index.html`: contenuti
-- `styles.css`: stile (navy `#10283f`, oro `#C0954A`)
-- `script.js`: menu mobile, scelta area → WhatsApp, animazioni
-- `assets/`: logo, foto, favicon
-- `CNAME`: dominio personalizzato giuseppescordamagliaconsulting.it
-
-Per modificare un testo basta cambiare `index.html` e fare commit: GitHub Pages aggiorna il sito in circa un minuto.
+## Struttura (multipagina)
+- `/` home
+- `/chi-sono/`
+- `/servizi/` e una pagina per servizio: `soluzioni-strategiche`, `digitalizzazione`, `automazione`, `siti-web-e-app`, `business-intelligence`, `formazione`
+- `/metodo/`, `/progetti/`, `/faq/`, `/contatti/`
+- `/privacy-policy/`, `/cookie-policy/`, `404.html`
+- `styles.css`, `script.js`, `assets/` condivisi da tutte le pagine
+- `sitemap.xml`, `robots.txt`, `CNAME` (dominio)

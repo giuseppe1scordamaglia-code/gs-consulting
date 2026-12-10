@@ -1,2 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://giuseppescordamagliaconsulting.it/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://giuseppescordamagliaconsulting.it/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/chi-sono/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/servizi/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/servizi/soluzioni-strategiche/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/servizi/digitalizzazione/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/servizi/automazione/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/servizi/siti-web-e-app/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/servizi/business-intelligence/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/servizi/formazione/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/metodo/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/progetti/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/faq/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/contatti/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/privacy-policy/</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>
+  <url><loc>https://giuseppescordamagliaconsulting.it/cookie-policy/</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>
+</urlset>
